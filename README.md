@@ -2,8 +2,8 @@
 
 An analysis of hospital encounters, claim costs, payer coverage and procedure use (2 January 2011 to 5 February 2022), built for the AnalystLab Africa healthcare intelligence project (Track A: Data Analytics). Tools: **Power BI, Power Query, DAX, SQL (PostgreSQL) and Python (pandas)**.
 
-![Dashboard overview](<img width="965" height="546" alt="Screenshot 2026-11-26 171204" src="https://github.com/user-attachments/assets/b77af22d-9823-4cb8-a468-8e171c25b634" />
-)
+![Dashboard overview](<img width="965" height="546" alt="Screenshot 2026-11-26 171204" src="https://github.com/user-attachments/assets/b77af22d-9823-4cb8-a468-8e171c25b634" />)
+
 <!-- Replace with a screenshot of your Overview page. Make sure no patient names or ids are visible. -->
 
 ## Business question
